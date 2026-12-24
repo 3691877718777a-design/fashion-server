@@ -1,4 +1,4 @@
-python
+
 import os
 from flask import Flask, request, jsonify
 from openai import OpenAI
